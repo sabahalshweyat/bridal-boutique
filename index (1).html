@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Ajloun | بوتيك عجلون لفساتين الزفاف والخطوبة الفاخرة</title>
+    <meta name="description" content="اكتشفي أجمل فساتين الزفاف، الخطوبة، والسهرة الفاخرة في عجلون، الأردن. تصاميم ملكية راقية مستوحاة من الموضة العالمية. حجز مواعد واستشارات مجانية.">
+    <meta name="keywords" content="فساتين زفاف عجلون, فساتين خطوبة, فساتين سهرة, بوتيك عجلون, Boutique Ajloun, فساتين زفاف الأردن, فساتين فخمة">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Boutique Ajloun | بوتيك عجلون لفساتين الزفاف والخطوبة الفاخرة">
+    <meta property="og:description" content="أرقى فساتين الخطوبة والزفاف والسهرة في عجلون. تصاميم حصرية تناسب ليلة العمر.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://boutique-ajloun.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- Schema.org Structured Data for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BridalShop",
+      "name": "Boutique Ajloun",
+      "image": "https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=1200&q=80",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "وسط البلد, بجانب قلعة عجلون",
+        "addressLocality": "عجلون",
+        "addressCountry": "JO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "32.3325",
+        "longitude": "35.7517"
+      },
+      "telephone": "+962770000000",
+      "priceRange": "70JOD - 300JOD",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Fonts: Cairo & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fbf8eb',
+                            100: '#f4eca9',
+                            200: '#eedf6b',
+                            300: '#e5cd38',
+                            400: '#d4af37', // Luxury Gold Main
+                            500: '#bfa02e',
+                            600: '#9d8021',
+                            700: '#7a6119',
+                            800: '#584310',
+                            900: '#3a2b08',
+                        },
+                        rose: {
+                            50: '#fff5f6',
+                            100: '#ffe8eb',
+                            200: '#ffd0d6',
+                            300: '#fba5b0',
+                            400: '#f47385',
+                            500: '#e34861',
+                        },
+                        charcoal: '#111111',
+                        ivory: '#FAF9F6'
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        playfair: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Luxury Cursor for Large Screens */
+        @media (min-width: 1024px) {
+            .custom-cursor {
+                width: 10px;
+                height: 10px;
+                border: 2px solid #d4af37;
+                border-radius: 50%;
+                position: fixed;
+                transform: translate(-50%, -50%);
+                pointer-events: none;
+                z-index: 9999;
+                transition: width 0.2s, height 0.2s, background-color 0.2s;
+            }
+            .custom-cursor-follower {
+                width: 30px;
+                height: 30px;
+                border: 1px solid rgba(212, 175, 55, 0.4);
+                border-radius: 50%;
+                position: fixed;
+                transform: translate(-50%, -50%);
+                pointer-events: none;
+                z-index: 9998;
+                transition: transform 0.1s ease-out, width 0.2s, height 0.2s, background-color 0.2s;
+            }
+            .hover-active .custom-cursor {
+                width: 24px;
+                height: 24px;
+                background-color: rgba(212, 175, 55, 0.2);
+            }
+            .hover-active .custom-cursor-follower {
+                width: 45px;
+                height: 45px;
+                border-color: #d4af37;
+            }
+        }
+
+        /* Glassmorphism Styles */
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+        }
+        .dark .glassmorphism {
+            background: rgba(17, 17, 17, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Golden Text Shimmer */
+        .gold-shimmer {
+            background: linear-gradient(to right, #9d8021 0%, #d4af37 25%, #f4eca9 50%, #d4af37 75%, #9d8021 100%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shine 4s linear infinite;
+        }
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        /* Image Zoom on hover */
+        .img-zoom:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF9F6;
+        }
+        .dark ::-webkit-scrollbar-track {
+            background: #111;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #bfa02e;
+        }
+
+        /* Loading Screen animations */
+        @keyframes scaleOut {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(1.1); opacity: 0; visibility: hidden; }
+        }
+        .loading-complete {
+            animation: scaleOut 0.8s forwards;
+        }
+
+        /* Floating Cards Effect */
+        .floating-card {
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s;
+        }
+        .floating-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+        }
+
+        /* Custom Reveal Animation classes */
+        .reveal-element {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .reveal-element.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-ivory dark:bg-charcoal text-gray-800 dark:text-gray-100 font-cairo transition-colors duration-300 relative overflow-x-hidden">
+
+    <div class="custom-cursor hidden lg:block" id="customCursor"></div>
+    <div class="custom-cursor-follower hidden lg:block" id="customFollower"></div>
+
+    <div id="loader" class="fixed inset-0 z-[10000] bg-charcoal flex flex-col items-center justify-center transition-all duration-700">
+        <div class="text-center">
+            <!-- Animated Crown Logo -->
+            <div class="mb-6 relative inline-block">
+                <i class="fa-solid fa-crown text-gold-400 text-6xl animate-bounce"></i>
+                <div class="absolute -inset-4 border border-gold-400/30 rounded-full animate-ping"></div>
+            </div>
+            <h1 class="font-playfair text-3xl tracking-widest text-gold-400 font-bold mb-2">BOUTIQUE AJLOUN</h1>
+            <p class="text-gray-400 text-sm tracking-widest font-light">فخامة الزفاف والخطوبة الفاخرة</p>
+            <div class="mt-8 w-48 h-[1px] bg-gray-800 mx-auto relative overflow-hidden">
+                <div class="absolute top-0 left-0 h-full w-1/2 bg-gold-400 animate-[loading_2s_infinite_linear]"></div>
+            </div>
+        </div>
+    </div>
+    <style>
+        @keyframes loading {
+            0% { left: -50%; }
+            100% { left: 100%; }
+        }
+    </style>
+
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 md:h-24 transition-all duration-300" id="headerHeight">
+                
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <i class="fa-solid fa-crown text-gold-400 text-2xl group-hover:rotate-12 transition-transform duration-300"></i>
+                    <div class="flex flex-col">
+                        <span class="font-playfair font-bold text-xl md:text-2xl tracking-wider text-gold-400 dark:text-gold-100">Boutique Ajloun</span>
+                        <span class="text-[9px] uppercase tracking-widest text-gray-500 dark:text-gray-400">Haute Couture</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm tracking-wide">
+                    <a href="#" class="hover:text-gold-400 transition-colors">الرئيسية</a>
+                    <a href="#gallery" class="hover:text-gold-400 transition-colors">مجموعتنا</a>
+                    <a href="#features" class="hover:text-gold-400 transition-colors">لماذا نحن</a>
+                    <a href="#testimonials" class="hover:text-gold-400 transition-colors">آراء السيدات</a>
+                    <a href="#visual-showcase" class="hover:text-gold-400 transition-colors">معرض الصور</a>
+                    <a href="#booking" class="hover:text-gold-400 transition-colors">حجز موعد</a>
+                    <a href="#contact" class="hover:text-gold-400 transition-colors">اتصل بنا</a>
+                </nav>
+
+                <!-- Side Controls (Dark Mode Toggle + Book Appointment CTA) -->
+                <div class="flex items-center gap-4">
+                    <!-- Light/Dark Toggle -->
+                    <button id="themeToggle" class="p-2.5 rounded-full hover:bg-gold-50 dark:hover:bg-charcoal/50 text-gray-600 dark:text-gray-300 hover:text-gold-400 transition-colors border border-gray-200/50 dark:border-gray-800/50" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-moon dark:hidden text-lg"></i>
+                        <i class="fa-solid fa-sun hidden dark:block text-lg text-gold-400"></i>
+                    </button>
+
+                    <!-- CTA Button -->
+                    <a href="#booking" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold tracking-wider uppercase bg-gold-400 hover:bg-gold-500 text-charcoal rounded-full transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105 active:scale-95">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <span>احجزِ موعدكِ الآن</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-full hover:bg-gold-50 dark:hover:bg-charcoal/50 text-gray-600 dark:text-gray-300 transition-colors" aria-label="Toggle Menu">
+                        <i class="fa-solid fa-bars text-xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden glassmorphism border-t border-gray-100/10 transition-all duration-300">
+            <div class="px-4 pt-4 pb-6 space-y-3 font-semibold text-center">
+                <a href="#" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">الرئيسية</a>
+                <a href="#gallery" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">مجموعتنا</a>
+                <a href="#features" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">لماذا نحن</a>
+                <a href="#testimonials" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">آراء السيدات</a>
+                <a href="#visual-showcase" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">معرض الصور</a>
+                <a href="#booking" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">حجز موعد</a>
+                <a href="#contact" class="block py-2.5 hover:bg-gold-400/10 rounded-lg hover:text-gold-400 transition-colors">اتصل بنا</a>
+                <a href="#booking" class="inline-flex w-full justify-center items-center gap-2 py-3 bg-gold-400 text-charcoal font-bold rounded-lg mt-4">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>حجز موعد فوري</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-black text-white py-20">
+        <!-- Background Zooming Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=1920&q=80" alt="Boutique Ajloun Wedding Dress" class="w-full h-full object-cover object-center opacity-60 scale-105 animate-[zoom_20s_infinite_alternate]" id="heroBg">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-charcoal"></div>
+        </div>
+        <style>
+            @keyframes zoom {
+                0% { transform: scale(1.02); }
+                100% { transform: scale(1.1); }
+            }
+        </style>
+
+        <!-- Golden sparkles layer -->
+        <div class="absolute inset-0 pointer-events-none opacity-30 mix-blend-screen" id="sparkles"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center mt-12">
+            <!-- Luxury badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold-400/40 bg-gold-400/10 text-gold-400 text-xs tracking-widest uppercase mb-6 animate-fade-in">
+                <i class="fa-solid fa-award"></i>
+                <span>خيار العرائس الأول في عجلون والشمال</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 font-cairo">
+                أجمل فساتين الخطوبة والزفاف <br class="hidden md:inline"> 
+                <span class="gold-shimmer font-playfair font-extrabold italic">في عجلون الفاتنة</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                مستوحاة من كبرى دور الأزياء العالمية مثل Elie Saab و Zuhair Murad. تصاميم ملكية تأخذك لعالم من الخيال والسحر في ليلتك المنتظرة.
+            </p>
+
+            <!-- CTA Actions -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#gallery" class="w-full sm:w-auto px-8 py-4 bg-gold-400 hover:bg-gold-500 text-charcoal font-bold rounded-full transition-all duration-300 shadow-xl hover:shadow-gold-400/20 hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+                    <span>استكشفي المجموعة</span>
+                    <i class="fa-solid fa-chevron-left text-xs"></i>
+                </a>
+                <a href="#booking" class="w-full sm:w-auto px-8 py-4 bg-transparent border-2 border-white hover:border-gold-400 hover:text-gold-400 text-white font-bold rounded-full transition-all duration-300 hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>احجزِ موعدكِ الفوري</span>
+                </a>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 opacity-80">
+                <span class="text-xs tracking-widest uppercase font-playfair text-gold-400">Discover More</span>
+                <div class="w-5 h-8 border-2 border-gold-400/30 rounded-full flex justify-center p-1">
+                    <div class="w-1.5 h-1.5 bg-gold-400 rounded-full animate-[bounce_1.5s_infinite]"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-12 bg-charcoal text-white border-y border-gold-400/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center" id="counterSection">
+                <!-- Stat 1 -->
+                <div class="p-4">
+                    <div class="text-gold-400 mb-2"><i class="fa-solid fa-gem text-3xl"></i></div>
+                    <div class="text-3xl md:text-4xl font-extrabold font-playfair text-white mb-1 tracking-tight" data-target="150">0</div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">فستان ملكي متاح</p>
+                </div>
+                <!-- Stat 2 -->
+                <div class="p-4">
+                    <div class="text-gold-400 mb-2"><i class="fa-solid fa-heart-circle-check text-3xl"></i></div>
+                    <div class="text-3xl md:text-4xl font-extrabold font-playfair text-white mb-1 tracking-tight" data-target="1200">0</div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">عروس ممتنة وسعيدة</p>
+                </div>
+                <!-- Stat 3 -->
+                <div class="p-4">
+                    <div class="text-gold-400 mb-2"><i class="fa-solid fa-award text-3xl"></i></div>
+                    <div class="text-3xl md:text-4xl font-extrabold font-playfair text-white mb-1 tracking-tight" data-target="15">0</div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">سنة خبرة وتألق</p>
+                </div>
+                <!-- Stat 4 -->
+                <div class="p-4">
+                    <div class="text-gold-400 mb-2"><i class="fa-solid fa-star-sharp-half-stroke text-3xl"></i></div>
+                    <div class="text-3xl md:text-4xl font-extrabold font-playfair text-white mb-1 tracking-tight" data-target="100">0</div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider font-semibold">تقييم رضا العملاء %</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-24 bg-white dark:bg-charcoal/90 relative overflow-hidden">
+        <div class="absolute right-0 top-0 w-96 h-96 bg-gold-400/5 rounded-full filter blur-3xl pointer-events-none"></div>
+        <div class="absolute left-0 bottom-0 w-96 h-96 bg-gold-400/5 rounded-full filter blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-element">
+                <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Our Standards</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight">
+                    سر تميز بوتيك عجلون عن الآخرين
+                </h2>
+                <div class="w-16 h-[2px] bg-gold-400 mx-auto mt-4"></div>
+                <p class="text-gray-500 dark:text-gray-400 mt-4 leading-relaxed font-light">
+                    نقدم تجربة متكاملة وخبرة استثنائية لكل عروس تبحث عن الكمال والرفاهية في أهم أيام حياتها.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">جودة عالمية وأقمشة فاخرة</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        ننتقي الخامات والخرز والدانتيل بأدق تفاصيلها من المنسوجات السويسرية والفرنسية الملكية لضمان بريق يخطف الأنظار.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">تعديلات ومقاسات دقيقة</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        لدينا فريق خبير من الخياطين المتخصصين لضبط الفستان ليناسب تفاصيل جسدكِ بدقة ويحقق الراحة الكاملة أثناء التحرك.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">استشارات مظهر مجانية</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        نرافقك خطوة بخطوة؛ نساعدك على اختيار نوع قصة الفستان الملائمة لشكل جسمك والطرحة الأنيقة والتاج الذي يبرز جمالك.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-receipt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">باقات أسعار ميسرة ومدروسة</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        توفير أفخر التصاميم بأسعار تناسب كل الميزانيات، مع إمكانية تأجير الفساتين لأول لبسة أو لمرات متتالية.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element" style="transition-delay: 100ms;">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">حجز مسبق مع خصوصية تامة</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        نحن نقدر أهمية الخصوصية، حيث يتم حجز البوتيك لكِ ولعائلتكِ بالكامل أثناء جلسة القياس والمشاهدة.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="floating-card glassmorphism p-8 rounded-2xl border border-gray-100 dark:border-gray-800 hover:border-gold-400/30 transition-all duration-300 reveal-element" style="transition-delay: 200ms;">
+                    <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 mb-6 text-xl">
+                        <i class="fa-solid fa-truck-ramp-box"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900 dark:text-white">تجهيز وتعقيم فائق</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light">
+                        نسلمكِ فستانكِ معقمًا بالكامل ومكويًا بأحدث تقنيات البخار الإيطالية ومعبأ في حافظة فخمة لحمايته من الأتربة.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-24 bg-gold-50/30 dark:bg-charcoal relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-element">
+                <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Exquisite Collection</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight">
+                    استكشفي أحدث فساتين الخطوبة والزفاف
+                </h2>
+                <div class="w-16 h-[2px] bg-gold-400 mx-auto mt-4"></div>
+                <p class="text-gray-500 dark:text-gray-400 mt-4 leading-relaxed font-light">
+                    استخدمي شريط البحث الفوري وأزرار التصفية المتطورة للعثور على فستان أحلامك بأسرع وقت.
+                </p>
+            </div>
+
+            <div class="glassmorphism p-6 rounded-2xl border border-gray-200/50 dark:border-gray-800/50 mb-12 shadow-xl reveal-element">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <!-- Live Search Input -->
+                    <div class="relative">
+                        <label class="block text-xs font-bold text-gray-400 dark:text-gray-500 mb-2 uppercase">البحث الفوري</label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-400">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </span>
+                            <input type="text" id="liveSearch" placeholder="ابحثي عن فستان..." class="w-full pl-4 pr-10 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                        </div>
+                    </div>
+
+                    <!-- Category Filter -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 dark:text-gray-500 mb-2 uppercase">تصنيف الفستان</label>
+                        <select id="filterCategory" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            <option value="all">الكل</option>
+                            <option value="wedding">فساتين زفاف</option>
+                            <option value="engagement">فساتين خطوبة</option>
+                            <option value="evening">فساتين سهرة</option>
+                        </select>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 dark:text-gray-500 mb-2 uppercase">أقصى ميزانية (بالدينار)</label>
+                        <select id="filterPrice" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            <option value="all">الكل</option>
+                            <option value="100">تحت 100 د.أ</option>
+                            <option value="180">تحت 180 د.أ</option>
+                            <option value="250">تحت 250 د.أ</option>
+                            <option value="300">تحت 300 د.أ</option>
+                        </select>
+                    </div>
+
+                    <!-- Size Filter -->
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 dark:text-gray-500 mb-2 uppercase">المقاس</label>
+                        <select id="filterSize" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            <option value="all">الكل</option>
+                            <option value="S">S (صغير)</option>
+                            <option value="M">M (وسط)</option>
+                            <option value="L">L (كبير)</option>
+                            <option value="XL">XL (كبير جداً)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="dressGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Javascript will inject the dynamic list of dress items here -->
+            </div>
+
+            <!-- No results visual message -->
+            <div id="noResults" class="hidden text-center py-24">
+                <i class="fa-solid fa-ghost text-5xl text-gold-400/40 mb-4 animate-bounce"></i>
+                <p class="text-xl font-bold mb-2">عذراً، لم نجد فساتين مطابقة لبحثكِ!</p>
+                <p class="text-sm text-gray-400">يرجى تعديل خيارات التصفية أو البحث عن كلمة أخرى.</p>
+                <button onclick="resetFilters()" class="mt-6 px-6 py-2.5 bg-gold-400 text-charcoal rounded-full text-xs font-bold tracking-wider hover:bg-gold-500 transition-colors">إعادة ضبط التصفية</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="dressModal" class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="glassmorphism w-full max-w-4xl rounded-2xl overflow-hidden shadow-2xl relative border border-white/10 flex flex-col md:flex-row transition-all duration-300 max-h-[90vh] md:max-h-[80vh]">
+            
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 z-50 w-10 h-10 rounded-full bg-black/40 hover:bg-gold-400 text-white hover:text-charcoal flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Image Area with zoom-gallery preview capability -->
+            <div class="w-full md:w-1/2 relative bg-black flex items-center justify-center overflow-hidden">
+                <img id="modalImg" src="" alt="Main Image" class="w-full h-full object-cover max-h-[40vh] md:max-h-full transition-transform duration-500 hover:scale-110">
+                <div class="absolute bottom-4 left-4 right-4 flex gap-2 justify-center">
+                    <!-- Thumbnail 1 -->
+                    <button class="w-12 h-12 rounded border-2 border-gold-400 overflow-hidden" onclick="changeModalThumb(this.querySelector('img').src)">
+                        <img id="modalThumb1" src="" class="w-full h-full object-cover">
+                    </button>
+                    <!-- Thumbnail 2 -->
+                    <button class="w-12 h-12 rounded border-2 border-transparent hover:border-gold-400 overflow-hidden" onclick="changeModalThumb(this.querySelector('img').src)">
+                        <img id="modalThumb2" src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    </button>
+                </div>
+            </div>
+
+            <!-- Content Details Area -->
+            <div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-between overflow-y-auto">
+                <div>
+                    <!-- Badge type -->
+                    <span id="modalTypeBadge" class="inline-block text-[10px] font-bold uppercase tracking-widest text-gold-400 mb-2 border border-gold-400/30 px-2.5 py-1 rounded-full"></span>
+                    
+                    <h3 id="modalTitle" class="text-2xl md:text-3xl font-extrabold text-gray-900 dark:text-white mb-3"></h3>
+                    
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="flex text-gold-400 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs text-gray-400 dark:text-gray-500">(12 مراجعة إيجابية)</span>
+                    </div>
+
+                    <div id="modalPrice" class="text-2xl font-black text-gold-400 mb-6"></div>
+
+                    <h4 class="text-xs font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest mb-2">وصف الفستان التفصيلي</h4>
+                    <p id="modalDesc" class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed font-light"></p>
+
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <span class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-1">المقاسات المتوفرة</span>
+                            <div id="modalSizes" class="flex gap-2"></div>
+                        </div>
+                        <div>
+                            <span class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-1">الألوان المتوفرة</span>
+                            <div id="modalColor" class="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTAs -->
+                <div class="flex gap-4">
+                    <button id="modalBookBtn" class="flex-1 py-3 bg-gold-400 hover:bg-gold-500 text-charcoal font-bold rounded-xl transition-all duration-300 hover:scale-105 flex items-center justify-center gap-2 text-sm">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <span>احجزِ هذا الفستان الآن</span>
+                    </button>
+                    <a id="modalWhatsappBtn" href="" target="_blank" class="px-4 py-3 bg-green-500 hover:bg-green-600 text-white rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="testimonials" class="py-24 bg-white dark:bg-charcoal/90 relative overflow-hidden">
+        <div class="absolute left-1/2 -translate-x-1/2 top-10 text-9xl text-gold-400/5 font-playfair font-bold pointer-events-none">Reviews</div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-element">
+                <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Our Happy Brides</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight">
+                    ماذا تقول سيدات عجلون عن باقتنا؟
+                </h2>
+                <div class="w-16 h-[2px] bg-gold-400 mx-auto mt-4"></div>
+            </div>
+
+            <!-- Review Carousel / Slider wrapper (Fully functional custom JS Slider with touch/swipe logic) -->
+            <div class="relative max-w-4xl mx-auto overflow-hidden">
+                <div class="flex transition-transform duration-500 ease-out" id="reviewSlider" style="transform: translateX(0%);">
+                    
+                    <!-- Slide 1 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="glassmorphism p-8 md:p-12 rounded-3xl border border-gray-100 dark:border-gray-800/80 text-center relative">
+                            <span class="absolute top-6 left-6 text-gold-400/10 text-6xl font-serif">“</span>
+                            <div class="flex justify-center text-gold-400 gap-1 mb-6">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 italic mb-8 leading-relaxed font-light">
+                                "لقد اخترت فستان زفافي الملكي من بوتيك عجلون، وكانت التجربة ساحرة تفوق الوصف! المعاملة فائقة الاحترام، والخياطة المخصصة جعلت الفستان كأنه فُصل بدقة متناهية من أجلي، أنصح كل عروس في الأردن بزيارته."
+                            </p>
+                            <div class="flex items-center justify-center gap-4">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Bride Pic" class="w-14 h-14 rounded-full object-cover border-2 border-gold-400">
+                                <div class="text-right">
+                                    <h4 class="font-bold text-gray-900 dark:text-white">روان الصمادي</h4>
+                                    <span class="text-xs text-gold-400">عروس موسم صيف 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="glassmorphism p-8 md:p-12 rounded-3xl border border-gray-100 dark:border-gray-800/80 text-center relative">
+                            <span class="absolute top-6 left-6 text-gold-400/10 text-6xl font-serif">“</span>
+                            <div class="flex justify-center text-gold-400 gap-1 mb-6">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 italic mb-8 leading-relaxed font-light">
+                                "أجمل ما في البوتيك هو المصداقية الكاملة والنظافة والتعقيم الممتاز. فستان خطوبتي لونه وردي ناعم كان حديث كل من حضر الحفل. جزيل الشكر لصاحبة البوتيك على استشاراتها الرائعة."
+                            </p>
+                            <div class="flex items-center justify-center gap-4">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Bride Pic" class="w-14 h-14 rounded-full object-cover border-2 border-gold-400">
+                                <div class="text-right">
+                                    <h4 class="font-bold text-gray-900 dark:text-white">فاطمة القضاة</h4>
+                                    <span class="text-xs text-gold-400">عروس موسم خريف 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="glassmorphism p-8 md:p-12 rounded-3xl border border-gray-100 dark:border-gray-800/80 text-center relative">
+                            <span class="absolute top-6 left-6 text-gold-400/10 text-6xl font-serif">“</span>
+                            <div class="flex justify-center text-gold-400 gap-1 mb-6">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 italic mb-8 leading-relaxed font-light">
+                                "لم أكن أتوقع وجود فساتين سهرة بهذه الرقي في عجلون! جئت من جرش خصيصاً بعد مديح إحدى قريباتي، وحقاً كانت النتيجة إطلالة ساحرة جداً وبسعر مناسب للغاية مقارنة بعمّان."
+                            </p>
+                            <div class="flex items-center justify-center gap-4">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Bride Pic" class="w-14 h-14 rounded-full object-cover border-2 border-gold-400">
+                                <div class="text-right">
+                                    <h4 class="font-bold text-gray-900 dark:text-white">لجين المومني</h4>
+                                    <span class="text-xs text-gold-400">حفلة تخرّج وسهرة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation arrows -->
+                <button onclick="prevSlide()" class="absolute top-1/2 -translate-y-1/2 right-2 md:right-4 z-20 w-11 h-11 rounded-full bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 hover:text-gold-400 shadow-md hover:shadow-lg flex items-center justify-center transition-all">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button onclick="nextSlide()" class="absolute top-1/2 -translate-y-1/2 left-2 md:left-4 z-20 w-11 h-11 rounded-full bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 hover:text-gold-400 shadow-md hover:shadow-lg flex items-center justify-center transition-all">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+
+                <!-- Indicator dots -->
+                <div class="flex justify-center gap-2 mt-8" id="sliderDots">
+                    <!-- Dots will be generated automatically in JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="visual-showcase" class="py-24 bg-gold-50/20 dark:bg-charcoal/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal-element">
+                <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Our Gilded Moments</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight">
+                    لحظات خالدة ولمسات حقيقية
+                </h2>
+                <div class="w-16 h-[2px] bg-gold-400 mx-auto mt-4"></div>
+                <p class="text-gray-500 dark:text-gray-400 mt-4 leading-relaxed font-light">
+                    مقتطفات من تفاصيل وتجهيزات فساتيننا التي تسحر كل عين تقع عليها.
+                </p>
+            </div>
+
+            <!-- Masonry Grid with zoom links -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                
+                <div class="group relative overflow-hidden rounded-2xl h-80 shadow-md hover:shadow-xl transition-all duration-300 reveal-element">
+                    <img src="https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=800&q=80" alt="Gown Detail" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-gold-400 font-bold uppercase tracking-wider">زفاف ملكي</span>
+                            <h4 class="text-white text-lg font-bold">تفاصيل الطرحة الفرنسية والتاج</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl h-80 shadow-md hover:shadow-xl transition-all duration-300 reveal-element" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80" alt="Gown Detail" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-gold-400 font-bold uppercase tracking-wider">سهرة حالمة</span>
+                            <h4 class="text-white text-lg font-bold">تطريز يدوي دقيق بخيوط من الحرير</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-2xl h-80 shadow-md hover:shadow-xl transition-all duration-300 reveal-element" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80" alt="Gown Detail" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex items-end p-6">
+                        <div>
+                            <span class="text-xs text-gold-400 font-bold uppercase tracking-wider">خطوبة مميزة</span>
+                            <h4 class="text-white text-lg font-bold">درجات اللون الذهبي والروز غولد</h4>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-24 bg-white dark:bg-charcoal/95 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-gold-400/5 via-transparent to-transparent pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Graphic & text info -->
+                <div class="reveal-element">
+                    <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Book Your Session</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight mb-6">
+                        احجزِ موعد قياس واستشارة مجانية <br class="hidden md:inline"> 
+                        <span class="gold-shimmer font-playfair font-extrabold italic">أنتِ وصديقاتكِ المقربات</span>
+                    </h2>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light mb-8">
+                        يرجى ملء النموذج أدناه لحجز البوتيك بالكامل لكِ ولعائلتكِ. سيتصل بكِ فريق خدمة العملاء لدينا خلال أقل من ساعتين لتأكيد موعد الحضور.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white">هل تفضلين التواصل السريع؟</h4>
+                                <p class="text-xs text-gray-500 dark:text-gray-400 font-light">اتصلي بنا مباشرة: <span class="font-bold text-gold-400 text-sm">+962 77 000 0000</span></p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 flex-shrink-0">
+                                <i class="fa-solid fa-business-time"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900 dark:text-white">أوقات العمل واستقبال العائلات</h4>
+                                <p class="text-xs text-gray-500 dark:text-gray-400 font-light">يوميًا من 10:00 صباحًا حتى 9:00 مساءً (الجمعة عطلة رسمية)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glassmorphism p-8 rounded-3xl border border-gray-100 dark:border-gray-800 shadow-2xl relative reveal-element" style="transition-delay: 200ms;">
+                    
+                    <!-- Submission success Toast overlay -->
+                    <div id="bookingSuccessToast" class="absolute inset-0 bg-white dark:bg-charcoal/95 rounded-3xl flex flex-col items-center justify-center text-center p-6 transition-all duration-500 transform scale-0 opacity-0 z-50">
+                        <div class="w-16 h-16 rounded-full bg-green-100 dark:bg-green-950/40 text-green-500 flex items-center justify-center text-3xl mb-4 animate-bounce">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">تم تسجيل حجزكِ بنجاح!</h3>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 font-light mb-6">لقد وصلتنا معلوماتكِ يا عروسنا المنتظرة. سنتواصل معكِ فوراً لتأكيد الحضور وتجهيز صالة العرض الخاصة بكِ.</p>
+                        <button onclick="resetBookingForm()" class="px-6 py-2.5 bg-gold-400 text-charcoal rounded-full text-xs font-bold uppercase hover:bg-gold-500 transition-colors">تسجيل حجز آخر</button>
+                    </div>
+
+                    <form id="appointmentForm" onsubmit="handleBooking(event)" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="bookName" class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-2">اسم العروس بالكامل</label>
+                                <input type="text" id="bookName" required placeholder="مثال: روان الصمادي" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <label for="bookPhone" class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-2">رقم الهاتف (الخلوي)</label>
+                                <input type="tel" id="bookPhone" required placeholder="07XXXXXXXX" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="bookDate" class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-2">التاريخ المفضل للزيارة</label>
+                                <input type="date" id="bookDate" required class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <label for="bookType" class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-2">نوع المناسبة</label>
+                                <select id="bookType" required class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                                    <option value="" disabled selected>اختاري نوع المناسبة</option>
+                                    <option value="wedding">زفاف ملكي</option>
+                                    <option value="engagement">خطوبة فاخرة</option>
+                                    <option value="evening">حفل سهرة / آخر</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Optional Message / Selected Dress Note -->
+                        <div>
+                            <label for="bookNotes" class="block text-xs font-bold text-gray-400 dark:text-gray-500 uppercase mb-2">ملاحظات إضافية (أو اسم الفستان المختار)</label>
+                            <textarea id="bookNotes" rows="3" placeholder="اكتبِ لنا أي تفاصيل ترغبين بمراعاتها أثناء زيارتكِ..." class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors"></textarea>
+                        </div>
+
+                        <!-- Submit CTA -->
+                        <button type="submit" class="w-full py-4 bg-gold-400 hover:bg-gold-500 text-charcoal font-bold rounded-xl transition-all duration-300 hover:scale-105 active:scale-95 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-calendar-plus text-lg"></i>
+                            <span>تأكيد تسجيل الموعد</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-gold-50/20 dark:bg-charcoal relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Map and Details -->
+                <div class="order-last lg:order-first reveal-element">
+                    <div class="glassmorphism p-4 rounded-3xl border border-gray-200 dark:border-gray-800 shadow-2xl overflow-hidden h-96">
+                        <!-- Custom Google Map Embed focused on Ajloun, Jordan -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1m12!1m3!1d13467.433469145946!2d35.74836695!3d32.3325171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151c800bc143c72b%3A0x6ec0c5bdc828d1fa!2sAjloun%20Castle!5e0!3m2!1sen!2sjo!4v1689999999999!5m2!1sen!2sjo" 
+                            class="w-full h-full rounded-2xl border-0" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Contact details & Form -->
+                <div class="reveal-element">
+                    <span class="text-xs font-bold tracking-widest text-gold-400 uppercase block mb-2">Get in Touch</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold font-cairo text-gray-900 dark:text-white leading-tight mb-6">
+                        اتصلي بنا أو تفضلي بزيارتنا في عجلون
+                    </h2>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed font-light mb-8">
+                        تقع صالة العرض الفاخرة الخاصة بنا في قلب عجلون، بجانب قلعة عجلون الأثرية، حيث الطبيعة الساحرة والتجربة الاستثنائية.
+                    </p>
+
+                    <!-- Contact form -->
+                    <form id="contactForm" onsubmit="handleContactSubmit(event)" class="space-y-4">
+                        <div class="relative">
+                            <input type="text" id="contactName" required placeholder="اسمكِ الكريم" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                        </div>
+                        <div class="relative">
+                            <input type="email" id="contactEmail" required placeholder="البريد الإلكتروني" class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors">
+                        </div>
+                        <div class="relative">
+                            <textarea id="contactMessage" rows="4" required placeholder="اكتبِ رسالتكِ أو استفساركِ هنا..." class="w-full px-4 py-3 bg-white dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-xl text-sm focus:outline-none focus:border-gold-400 focus:ring-1 focus:ring-gold-400 transition-colors"></textarea>
+                        </div>
+                        <button type="submit" class="px-8 py-3 bg-gold-400 hover:bg-gold-500 text-charcoal font-bold rounded-xl text-sm transition-all duration-300 hover:scale-105 active:scale-95">
+                            إرسال الرسالة الفورية
+                        </button>
+                    </form>
+                    <div id="contactSuccessMsg" class="hidden mt-4 text-green-500 text-sm font-semibold">
+                        <i class="fa-solid fa-circle-check"></i> شكراً لتواصلكِ معنا! سنقوم بالرد على استفساركِ في أقرب وقت.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-charcoal text-white border-t border-gold-400/20 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                
+                <!-- About Column -->
+                <div>
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-crown text-gold-400 text-2xl"></i>
+                        <span class="font-playfair font-bold text-2xl tracking-wider text-gold-400">Boutique Ajloun</span>
+                    </a>
+                    <p class="text-xs text-gray-400 leading-relaxed font-light">
+                        نهدف لتقديم أروع الإطلالات الملكية لكل عروس تبحث عن فستان يعبر عن شخصيتها ويخلد يومها التاريخي، مع الحفاظ على عراقة عجلون وتأثير الموضة العالمية.
+                    </p>
+                </div>
+
+                <!-- Hours Column -->
+                <div>
+                    <h3 class="font-bold text-sm tracking-widest text-gold-400 uppercase mb-6">ساعات العمل</h3>
+                    <ul class="space-y-3 text-xs text-gray-400 font-light">
+                        <li class="flex justify-between border-b border-gray-800 pb-1">
+                            <span>السبت - الخميس:</span>
+                            <span class="text-white">10:00 ص - 9:00 م</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-1">
+                            <span>الجمعة:</span>
+                            <span class="text-gold-400 font-bold">عطلة رسمية</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Navigation Column -->
+                <div>
+                    <h3 class="font-bold text-sm tracking-widest text-gold-400 uppercase mb-6">روابط سريعة</h3>
+                    <div class="grid grid-cols-2 gap-2 text-xs text-gray-400 font-light">
+                        <a href="#" class="hover:text-gold-400 transition-colors">الرئيسية</a>
+                        <a href="#gallery" class="hover:text-gold-400 transition-colors">مجموعتنا</a>
+                        <a href="#features" class="hover:text-gold-400 transition-colors">لماذا نحن</a>
+                        <a href="#testimonials" class="hover:text-gold-400 transition-colors">آراء السيدات</a>
+                        <a href="#booking" class="hover:text-gold-400 transition-colors">حجز موعد</a>
+                        <a href="#contact" class="hover:text-gold-400 transition-colors">اتصل بنا</a>
+                    </div>
+                </div>
+
+                <!-- Contact & Social Column -->
+                <div>
+                    <h3 class="font-bold text-sm tracking-widest text-gold-400 uppercase mb-6">معلومات الاتصال</h3>
+                    <ul class="space-y-3 text-xs text-gray-400 font-light">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-gold-400"></i>
+                            <span>+962 77 000 0000</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-gold-400"></i>
+                            <span>عجلون، بالقرب من القلعة، الأردن</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-gold-400"></i>
+                            <span>info@boutique-ajloun.com</span>
+                        </li>
+                    </ul>
+
+                    <!-- Social Icons -->
+                    <div class="flex gap-4 mt-6">
+                        <a href="https://facebook.com" target="_blank" class="w-8 h-8 rounded-full bg-gray-800 hover:bg-gold-400 hover:text-charcoal flex items-center justify-center transition-colors text-sm" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="w-8 h-8 rounded-full bg-gray-800 hover:bg-gold-400 hover:text-charcoal flex items-center justify-center transition-colors text-sm" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/962770000000" target="_blank" class="w-8 h-8 rounded-full bg-gray-800 hover:bg-gold-400 hover:text-charcoal flex items-center justify-center transition-colors text-sm" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="border-t border-gray-800 pt-8 mt-8 text-center text-xs text-gray-500 font-light flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Boutique Ajloun. جميع الحقوق محفوظة لـ بوتيك عجلون لفساتين الزفاف والخطوبة.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition-colors">سياسة الخصوصية</a>
+                    <a href="#" class="hover:text-white transition-colors">شروط الاستخدام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/962770000000?text=مرحباً%20بوتيك%20عجلون،%20أود%20الاستفسار%20عن%20فساتين%20الزفاف%20والخطوبة" target="_blank" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 hover:bg-green-600 transition-all active:scale-95" aria-label="Contact WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Return to top button -->
+    <button id="backToTop" class="fixed bottom-6 left-6 z-40 w-11 h-11 bg-gold-400 text-charcoal rounded-full flex items-center justify-center shadow-lg hover:scale-110 hover:bg-gold-500 transition-all active:scale-95 opacity-0 pointer-events-none" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Dress Database representation
+        const dresses = [
+            {
+                id: 1,
+                name: "فستان لورين الملكي",
+                type: "wedding",
+                price: 300,
+                sizes: ["L", "XL"],
+                color: "أبيض عاجي (Ivory)",
+                desc: "يتميز بقصة ملكية مبهرة وتطريز فرنسي معقد يمتد على كامل الصدر والذيل الطويل. مصمم خصيصاً للعرائس اللواتي يبحثن عن البريق الخالد.",
+                img: "https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                name: "فستان روتشيلد الذهبي",
+                type: "engagement",
+                price: 180,
+                sizes: ["M", "L"],
+                color: "ذهبي ناعم (Soft Gold)",
+                desc: "مستوحى من تصميمات زهير مراد بكتف واحد وطيات فاخرة من التول والشيفون اللامع ليمنحكِ جاذبية فريدة وحركة انسيابية واثقة.",
+                img: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1518049360754-ac47210a5991?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                name: "فستان فيكتوريا المخملي",
+                type: "evening",
+                price: 120,
+                sizes: ["S", "M"],
+                color: "أسود ملكي (Royal Black)",
+                desc: "فستان سهرة كلاسيكي ضيق مع تفاصيل شفافة وأكمام طويلة مطرزة بالخرز الأسود البراق لإطلالة مسائية غامضة وساحرة.",
+                img: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                name: "سندريلا الطيف",
+                type: "wedding",
+                price: 250,
+                sizes: ["S", "M", "L"],
+                color: "أبيض ثلجي (Ice White)",
+                desc: "فستان منفوش كقصص الخيال غني بالورود الثلاثية الأبعاد والتول المتدرج الذي يضفي طابعاً ملكياً مبهجاً ومميزاً.",
+                img: "https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1594552072238-b8a33785b261?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 5,
+                name: "ياسمين الشام",
+                type: "engagement",
+                price: 150,
+                sizes: ["M", "L"],
+                color: "وردي ناعم (Light Pink)",
+                desc: "تصميم انسيابي هادئ ومريح جداً، مكسو بالدانتيل الفاخر والخرز المتلألئ ليتناسب مع أمسيات الخطوبة العائلية والحفلات الأنيقة.",
+                img: "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1518049360754-ac47210a5991?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 6,
+                name: "الأوركيد الفاخر",
+                type: "evening",
+                price: 90,
+                sizes: ["S", "M"],
+                color: "بيج لؤلؤي (Pearlish Beige)",
+                desc: "فستان سهرة ناعم بقصة صدر مفتوحة قليلاً مع فتحة جانبية أنيقة وتطريزات براقة خفيفة للفتيات اللواتي يعشقن البساطة الفخمة.",
+                img: "https://images.unsplash.com/photo-1518049360754-ac47210a5991?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 7,
+                name: "التاج الفضي الماسي",
+                type: "wedding",
+                price: 220,
+                sizes: ["M", "L"],
+                color: "أبيض فضي (Silver White)",
+                desc: "يجمع بين التصميم الكلاسيكي الأنيق واللمعان الفضي المعاصر بفضل تداخل الترتر الفضي اللامع مع حبات اللؤلؤ الفاخرة.",
+                img: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1549417229-aa67d3263c09?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 8,
+                name: "زهور الليل العميقة",
+                type: "evening",
+                price: 70,
+                sizes: ["XS", "S"],
+                color: "كحلي داكن (Navy Blue)",
+                desc: "قصة حورية البحر التي تحدد تفاصيل القوام، مصنوعة من الكريب والساتان الفاخر مع تطريز خفيف وذيل مبسط ينساب برقي.",
+                img: "https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=600&q=80",
+                imgAlt: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        const themeToggle = document.getElementById('themeToggle');
+        
+        // Initialize Theme from localStorage or Default
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        window.onload = function() {
+            const loader = document.getElementById('loader');
+            loader.classList.add('loading-complete');
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 800);
+
+            // Start reveal scroll triggers
+            initRevealOnScroll();
+            // Start counter animation triggers
+            initCounterObserver();
+            // Initialize Gallery
+            renderDresses(dresses);
+            // Render slider dots
+            renderSliderDots();
+        };
+
+        // Custom Cursor movement handling
+        const cursor = document.getElementById('customCursor');
+        const follower = document.getElementById('customFollower');
+
+        document.addEventListener('mousemove', (e) => {
+            if (cursor && follower) {
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
+                
+                // Slight follower lag
+                setTimeout(() => {
+                    follower.style.left = e.clientX + 'px';
+                    follower.style.top = e.clientY + 'px';
+                }, 50);
+            }
+        });
+
+        // Add class on hover for interactive elements to enlarge cursor
+        const interactiveSelectors = 'a, button, select, input, textarea, [role="button"]';
+        document.body.addEventListener('mouseenter', (e) => {
+            if (e.target.matches(interactiveSelectors)) {
+                document.body.classList.add('hover-active');
+            }
+        }, true);
+
+        document.body.addEventListener('mouseleave', (e) => {
+            if (e.target.matches(interactiveSelectors)) {
+                document.body.classList.remove('hover-active');
+            }
+        }, true);
+
+        const header = document.getElementById('mainHeader');
+        const headerHeight = document.getElementById('headerHeight');
+        const backToTop = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            // Header shrink and glassmorphism activation
+            if (window.scrollY > 50) {
+                header.classList.add('glassmorphism', 'shadow-md');
+                headerHeight.classList.remove('h-24');
+                headerHeight.classList.add('h-16', 'md:h-20');
+            } else {
+                header.classList.remove('glassmorphism', 'shadow-md');
+                headerHeight.classList.remove('h-16', 'md:h-20');
+                headerHeight.classList.add('h-24');
+            }
+
+            // Back to top visibility
+            if (window.scrollY > 600) {
+                backToTop.classList.remove('opacity-0', 'pointer-events-none');
+                backToTop.classList.add('opacity-100', 'pointer-events-auto');
+            } else {
+                backToTop.classList.add('opacity-0', 'pointer-events-none');
+                backToTop.classList.remove('opacity-100', 'pointer-events-auto');
+            }
+        });
+
+        // Back to top smooth execution
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = "fa-solid fa-bars text-xl";
+            } else {
+                menuIcon.className = "fa-solid fa-xmark text-xl";
+            }
+        });
+
+        // Close menu when clicking link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = "fa-solid fa-bars text-xl";
+            });
+        });
+
+        const liveSearchInput = document.getElementById('liveSearch');
+        const filterCategory = document.getElementById('filterCategory');
+        const filterPrice = document.getElementById('filterPrice');
+        const filterSize = document.getElementById('filterSize');
+
+        function renderDresses(items) {
+            const grid = document.getElementById('dressGrid');
+            const noResults = document.getElementById('noResults');
+            grid.innerHTML = "";
+
+            if (items.length === 0) {
+                noResults.classList.remove('hidden');
+                grid.classList.add('hidden');
+                return;
+            } else {
+                noResults.classList.add('hidden');
+                grid.classList.remove('hidden');
+            }
+
+            items.forEach(item => {
+                const typeLabel = item.type === 'wedding' ? 'زفاف ملكي' : item.type === 'engagement' ? 'خطوبة فاخرة' : 'سهرة راقية';
+                const typeBadgeColor = item.type === 'wedding' ? 'border-gold-400 text-gold-400' : item.type === 'engagement' ? 'border-rose-400 text-rose-400' : 'border-gray-400 text-gray-400';
+                
+                const card = document.createElement('div');
+                card.className = "floating-card bg-white dark:bg-charcoal border border-gray-100 dark:border-gray-800 rounded-3xl overflow-hidden shadow-sm group hover:shadow-xl transition-all duration-300 relative reveal-element active";
+                card.innerHTML = `
+                    <!-- Image Area -->
+                    <div class="relative overflow-hidden h-96 bg-gray-100 dark:bg-gray-900 img-zoom">
+                        <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover transition-transform duration-700 ease-out" loading="lazy" onerror="this.src='https://placehold.co/400x600/111/fff?text=${encodeURIComponent(item.name)}'">
+                        <!-- Absolute category label -->
+                        <span class="absolute top-4 right-4 z-10 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border glassmorphism ${typeBadgeColor}">
+                            ${typeLabel}
+                        </span>
+                    </div>
+
+                    <!-- Details content -->
+                    <div class="p-6">
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white mb-2 group-hover:text-gold-400 transition-colors">${item.name}</h3>
+                        
+                        <!-- Price and Sizes row -->
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-xl font-black text-gold-400">${item.price} د.أ</span>
+                            <div class="flex gap-1">
+                                ${item.sizes.map(size => `<span class="w-6 h-6 rounded-full border border-gray-200 dark:border-gray-800 text-[10px] flex items-center justify-center font-bold text-gray-500">${size}</span>`).join('')}
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex gap-2">
+                            <button onclick="openModal(${item.id})" class="flex-1 py-3 border border-gold-400/30 hover:border-gold-400 text-gold-400 text-xs font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-1.5 hover:bg-gold-400 hover:text-charcoal">
+                                <i class="fa-solid fa-eye"></i>
+                                <span>عرض التفاصيل</span>
+                            </button>
+                            <button onclick="autoBook(${item.id})" class="px-4 py-3 bg-gold-400 hover:bg-gold-500 text-charcoal text-xs font-bold rounded-xl transition-all duration-300 flex items-center justify-center gap-1.5 hover:scale-105">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <span>حجز</span>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterData() {
+            const searchVal = liveSearchInput.value.toLowerCase().trim();
+            const catVal = filterCategory.value;
+            const priceVal = filterPrice.value;
+            const sizeVal = filterSize.value;
+
+            const filtered = dresses.filter(item => {
+                // Match search
+                const matchSearch = item.name.toLowerCase().includes(searchVal) || item.desc.toLowerCase().includes(searchVal);
+                
+                // Match category
+                const matchCat = catVal === 'all' || item.type === catVal;
+                
+                // Match price
+                const matchPrice = priceVal === 'all' || item.price <= parseInt(priceVal);
+
+                // Match size
+                const matchSize = sizeVal === 'all' || item.sizes.includes(sizeVal);
+
+                return matchSearch && matchCat && matchPrice && matchSize;
+            });
+
+            renderDresses(filtered);
+        }
+
+        // Hook filters to event listeners
+        liveSearchInput.addEventListener('input', filterData);
+        filterCategory.addEventListener('change', filterData);
+        filterPrice.addEventListener('change', filterData);
+        filterSize.addEventListener('change', filterData);
+
+        function resetFilters() {
+            liveSearchInput.value = "";
+            filterCategory.value = "all";
+            filterPrice.value = "all";
+            filterSize.value = "all";
+            renderDresses(dresses);
+        }
+
+        const modal = document.getElementById('dressModal');
+        const modalImg = document.getElementById('modalImg');
+        const modalThumb1 = document.getElementById('modalThumb1');
+        const modalThumb2 = document.getElementById('modalThumb2');
+        const modalTypeBadge = document.getElementById('modalTypeBadge');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalPrice = document.getElementById('modalPrice');
+        const modalDesc = document.getElementById('modalDesc');
+        const modalSizes = document.getElementById('modalSizes');
+        const modalColor = document.getElementById('modalColor');
+        const modalBookBtn = document.getElementById('modalBookBtn');
+        const modalWhatsappBtn = document.getElementById('modalWhatsappBtn');
+
+        function openModal(id) {
+            const item = dresses.find(d => d.id === id);
+            if (!item) return;
+
+            modalImg.src = item.img;
+            modalThumb1.src = item.img;
+            modalThumb2.src = item.imgAlt;
+
+            modalTypeBadge.innerText = item.type === 'wedding' ? 'زفاف ملكي' : item.type === 'engagement' ? 'خطوبة فاخرة' : 'سهرة راقية';
+            modalTitle.innerText = item.name;
+            modalPrice.innerText = `${item.price} دينار أردني`;
+            modalDesc.innerText = item.desc;
+            
+            modalSizes.innerHTML = item.sizes.map(size => `<span class="px-3 py-1 bg-gray-100 dark:bg-charcoal border border-gray-200 dark:border-gray-800 rounded-lg text-xs font-bold text-gray-600 dark:text-gray-300">${size}</span>`).join('');
+            modalColor.innerHTML = `
+                <span class="w-4 h-4 rounded-full bg-gold-400 inline-block"></span>
+                <span>${item.color}</span>
+            `;
+
+            // Setup button interactions inside modal
+            modalBookBtn.setAttribute('onclick', `closeModal(); autoBook(${item.id});`);
+            modalWhatsappBtn.href = `https://wa.me/962770000000?text=${encodeURIComponent('مرحباً بوتيك عجلون، أود الاستفسار عن تفاصيل وحجز فستان: ' + item.name + ' بسعر ' + item.price + ' د.أ')}`;
+
+            // Show modal
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function changeModalThumb(src) {
+            modalImg.src = src;
+        }
+
+        // Close modal when clicking outside contents
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        function autoBook(id) {
+            const item = dresses.find(d => d.id === id);
+            if (!item) return;
+
+            const noteField = document.getElementById('bookNotes');
+            const typeSelect = document.getElementById('bookType');
+            
+            noteField.value = `أود الاستعلام وتجربة: ${item.name} (السعر: ${item.price} د.أ، الألوان: ${item.color})`;
+            typeSelect.value = item.type;
+
+            // Smooth scroll to form
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function handleBooking(event) {
+            event.preventDefault();
+            // Perform fake validation/saving
+            const toast = document.getElementById('bookingSuccessToast');
+            toast.classList.remove('scale-0', 'opacity-0');
+            toast.classList.add('scale-100', 'opacity-100');
+        }
+
+        function resetBookingForm() {
+            document.getElementById('appointmentForm').reset();
+            const toast = document.getElementById('bookingSuccessToast');
+            toast.classList.add('scale-0', 'opacity-0');
+            toast.classList.remove('scale-100', 'opacity-100');
+        }
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            document.getElementById('contactForm').reset();
+            const contactMsg = document.getElementById('contactSuccessMsg');
+            contactMsg.classList.remove('hidden');
+            setTimeout(() => {
+                contactMsg.classList.add('hidden');
+            }, 6000);
+        }
+
+        let currentSlide = 0;
+        const totalSlides = 3; // Static number of slides we defined in HTML
+
+        function renderSliderDots() {
+            const dotsContainer = document.getElementById('sliderDots');
+            dotsContainer.innerHTML = "";
+            for (let i = 0; i < totalSlides; i++) {
+                const dot = document.createElement('button');
+                dot.className = `w-2.5 h-2.5 rounded-full transition-all duration-300 ${i === currentSlide ? 'bg-gold-400 w-6' : 'bg-gray-300 dark:bg-gray-700'}`;
+                dot.setAttribute('onclick', `goToSlide(${i})`);
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateSlider() {
+            const slider = document.getElementById('reviewSlider');
+            slider.style.transform = `translateX(${currentSlide * 100}%)`;
+            renderSliderDots();
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlider();
+        }
+
+        function initRevealOnScroll() {
+            const observerOptions = {
+                root: null,
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target); // Reveal once
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.reveal-element').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        function initCounterObserver() {
+            const section = document.getElementById('counterSection');
+            if (!section) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounters();
+                        observer.unobserve(section);
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            observer.observe(section);
+        }
+
+        function animateCounters() {
+            const counters = document.querySelectorAll('#counterSection [data-target]');
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 2000; // 2 seconds
+                const stepTime = Math.max(Math.floor(duration / target), 10);
+                
+                let current = 0;
+                const increment = target / (duration / stepTime);
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.innerText = target.toLocaleString();
+                        clearInterval(timer);
+                    } else {
+                        counter.innerText = Math.floor(current).toLocaleString();
+                    }
+                }, stepTime);
+            });
+        }
+    </script>
+</body>
+</html>
